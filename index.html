@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="shortcut icon" href="alecrim.png" type="image/x-icon">
+<link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="stylemedia.css">
+    <title>Hildegard de Bingen</title>
+</head>
+<body onresize="mudoutamanho()">  
+        
+    <header>
+    <h1>Hildegard de Bingen</h1>
+        <i class="material-symbols-outlined" onclick="clickMenu()" style="cursor: pointer;">menu</i>
+        <menu id="itens">
+            <ul>
+                <li><a href="index.html">About</a></li>
+                <li><a href="works.html">Works</a></li>
+                <li><a href="music.html">Music</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </menu>
+    </header>
+    <main>
+        <article>
+            <h1>Hildegard de Bingen</h1>
+            <figure><img src="Hildegard_von_Bingen.jpg" alt="hildegard de bingen" width="300"><figcaption>Retrato de Hildegard no Liber scivias Domini <br> <cite>Fonte:Wikipedia Dominio publico</cite></figcaption></figure>
+            <p>Hildegard de Bingen (1098-1179) was a German Benedictine abbess, writer, composer, philosopher, and visionary. She is considered one of the most important figures of the medieval period and is known for her contributions to music, theology, and natural history.</p>
+            <p>Hildegard was born in Bermersheim, Germany, and entered the Benedictine monastery at a young age. She later founded her own convent, Rupertsberg, where she lived for the rest of her life. Hildegard was a prolific writer, producing works on a wide range of topics, including theology, medicine, and natural history. She is also known for her visionary experiences, which she recorded in her writings and which inspired much of her work.</p>
+            <p>Hildegard's music is particularly notable for its unique style and spiritual depth. She composed a large body of sacred music, including hymns, sequences, and antiphons, which are still performed today. Her music is characterized by its soaring melodies and rich harmonies, and it has been praised for its emotional power and spiritual intensity. </p>
+            
+        </article>
+        <cite>Fonte: <a target="_blank" href="https://pt.wikipedia.org/wiki/Hildegarda_de_Bingen">Wikipedia</a></cite>
+    </main> 
+
+    <script>
+function mudoutamanho() {
+    let itens = document.getElementById("itens");
+
+    if (window.innerWidth >= 768) {
+        itens.style.display = "block";
+    } else {
+        itens.style.display = "none";
+    }
+}
+
+
+
+
+function clickMenu() {
+    let itens = document.getElementById("itens");
+
+    if (itens.style.display === "block") {
+        itens.style.display = "none";
+    } else {
+        itens.style.display = "block";
+    }
+}
+
+    </script>
+</body>
+</html>

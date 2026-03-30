@@ -1,0 +1,41 @@
+
+
+
+@media screen  and (min-width: 768px) {
+    .material-symbols-outlined {
+        display: none;
+    }
+ 
+        #itens  {
+        display: block;
+    }
+     #itens > ul > li  {
+        display: inline-block;
+        padding: px;
+     }   
+    main{
+        width: 768px;
+    } 
+     
+    iframe{
+        display: block;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+    }
+}
+
+@media print {
+    .material-symbols-outlined {
+        display: none;
+
+    }
+    menu{
+        display: none;
+    }
+    article::after{
+        content: " Este site foi desenvolvido por Vanessa, para fins de estudo. ";
+        display: block;
+        margin-bottom: 10px;
+    }
+}
